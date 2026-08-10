@@ -71,8 +71,7 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 - Created an interactive Streamlit web application for real-time predictions.
 - Implemented feature engineering, data preprocessing, model training, and evaluation.
 
-🔗 **Repository:** *(Add your GitHub repository link here)*
-
+🔗 **Repository:** https://github.com/PragnaNerella0709/Ai_employee_attrition_prediction
 ---
 
 ### 🔹 Sales Performance Dashboard
@@ -83,7 +82,7 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 - Reduced manual reporting effort by approximately 60%.
 - Identified high-performing products and key revenue trends.
 
-🔗 **Repository:** *(Add your GitHub repository link here)*
+🔗 **Repository:** https://github.com/PragnaNerella0709/Global-Retail-Sales-Dashboard-Power-BI
 
 ---
 
@@ -95,7 +94,7 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 - Created visualizations to support business decision-making.
 - Generated actionable insights for customer segmentation.
 
-🔗 **Repository:** *(Add your GitHub repository link here)*
+🔗 **Repository:** https://github.com/PragnaNerella0709/EDA-analysis-on-Python-resources
 
 ---
 
@@ -107,7 +106,7 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 - Optimized queries to improve data retrieval performance.
 - Produced analytical reports for business insights and performance tracking.
 
-🔗 **Repository:** https://github.com/PragnaNerella0709/Employee-Attrition-Prediction
+🔗 **Repository:** https://github.com/PragnaNerella0709/Employee-Management-MYSQL_Project
 ## 📜 Certifications
 
 
