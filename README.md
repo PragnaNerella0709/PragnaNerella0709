@@ -71,7 +71,7 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 - Created an interactive Streamlit web application for real-time predictions.
 - Implemented feature engineering, data preprocessing, model training, and evaluation.
 
-🔗 **Repository:** https://github.com/PragnaNerella0709/Ai_employee_attrition_prediction
+🔗 **Repository:**  https://github.com/PragnaNerella0709/Ai_employee_attrition_prediction
 ---
 
 ### 🔹 Sales Performance Dashboard
