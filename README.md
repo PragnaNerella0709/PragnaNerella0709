@@ -147,6 +147,5 @@ Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics
 ## 📫 Connect with Me
 - LinkedIn:https://www.linkedin.com/in/pragna-nerella-9a666a39a/
 - Email:simbavadlakonda0709@gmail.com
-- github:## 📈 GitHub Stats
 
-![Pragna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PragnaNerella0709&show_icons=true&theme=tokyonight&hide_border=true)
+
