@@ -2,7 +2,7 @@
 
 # Hi there, I'm Pragna Nerella 👋
 
-### Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
+### Aspiring Data Scientist | Python | SQL | Power BI | Machine Learning
 
 Welcome to my GitHub! I'm an MBA graduate (2024) passionate about Data Analytics, Machine Learning, and building data-driven solutions. I enjoy solving real-world problems using Python, SQL, Power BI, and modern data analysis techniques
 
